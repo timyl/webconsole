@@ -389,8 +389,8 @@ class ProfileMapperImpl implements ProfileMapper {
                 "5qi": data.default5qi,
                 arp: {
                     priorityLevel: 8,
-                    preemptCap: "",
-                    preemptVuln: "",
+                    preemptCap: "MAY_PREEMPT",
+                    preemptVuln: "PREEMPTABLE",
                 },
                 priorityLevel: 8,
             },

@@ -101,6 +101,8 @@ func GetSampleJSON(c *gin.Context) {
 						Var5qi: DefaultVar5qi,
 						Arp: &models.Arp{
 							PriorityLevel: DefaultPriorityLevel,
+							PreemptCap:    models.PreemptionCapability_MAY_PREEMPT,
+							PreemptVuln:   models.PreemptionVulnerability_PREEMPTABLE,
 						},
 						PriorityLevel: DefaultPriorityLevel,
 					},
@@ -130,6 +132,8 @@ func GetSampleJSON(c *gin.Context) {
 						Var5qi: DefaultVar5qi,
 						Arp: &models.Arp{
 							PriorityLevel: DefaultPriorityLevel,
+							PreemptCap:    models.PreemptionCapability_MAY_PREEMPT,
+							PreemptVuln:   models.PreemptionVulnerability_PREEMPTABLE,
 						},
 						PriorityLevel: DefaultPriorityLevel,
 					},
